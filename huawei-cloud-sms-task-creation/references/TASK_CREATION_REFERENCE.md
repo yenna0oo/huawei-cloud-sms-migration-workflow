@@ -109,7 +109,7 @@ template creation, no auto-create.
 |-----------|-------|--------|
 | syncing | false | Skip incremental sync (avoids 80% vols_map errors) |
 | use_public_ip | false | Private network only (no EIP) |
-| start_target_server | true | Start target after migration |
+| start_target_server | false | Keep target stopped after migration; startup requires separate approval |
 
 ### NOT Used (existing target servers)
 
@@ -220,7 +220,7 @@ hcloud SMS CreateTask --cli-region=<region> \
   --os_type="LINUX" \
   --syncing=false \
   --use_public_ip=false \
-  --start_target_server=true \
+  --start_target_server=false \
   --region_name="<region_name>" \
   --region_id="<region_id>" \
   --project_name="<project_name>" \
