@@ -75,7 +75,7 @@ def generate_task_command(server, data, mmdd, region):
         f"--os_type={os_type}",
         "--syncing=false",
         "--use_public_ip=false",
-        "--start_target_server=true",
+        "--start_target_server=false",
         f"--region_name={data['region_name']}",
         f"--region_id={data['region_id']}",
         f"--project_name={data['project_name']}",
