@@ -108,6 +108,7 @@ About to create:
     server-02_0915: source xxx -> target yyy (WINDOWS, MIGRATE_BLOCK)
     server-03_0915: source xxx -> target yyy (LINUX, MIGRATE_FILE)
   Network: Private (no EIP)
+  Target startup after migration: Disabled (start_target_server=false)
   All tasks will be in READY state after creation (not started)
 
 Confirm? (ok / cancel)
@@ -126,7 +127,7 @@ hcloud SMS CreateTask --cli-region=<region> \
   --os_type=LINUX \
   --syncing=false \
   --use_public_ip=false \
-  --start_target_server=true \
+  --start_target_server=false \
   --region_name=<region_name> --region_id=<region_id> \
   --project_name=<project_name> --project_id=<project_id> \
   --source_server.id=<source_server_id> \
